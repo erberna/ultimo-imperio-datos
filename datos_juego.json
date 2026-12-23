@@ -129,6 +129,43 @@
      ],
      "nombre": "Fin de una Era (1453–1492)",
      "version": 1
+    },
+    {
+     "actos": [
+      2,
+      4,
+      5
+     ],
+     "descripcion": "Cuatrocientos años de guerra entre los reinos cristianos de la península y los estados islámicos de al-Andalus: desde la victoria de Alcoraz (1085) hasta la capitulación de Granada (1492).",
+     "desde": 1085,
+     "escenarios": [
+      "alcoraz_1085",
+      "navas_tolosa_1212",
+      "granada_1238",
+      "sevilla_1248",
+      "ronda_1485",
+      "malaga_1487",
+      "baza_1489",
+      "granada_1492"
+     ],
+     "fuente": "Chronicon Adefonsi Imperatoris; Crónica de Alfonso X, Estoria de España; Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Crónicas de la Guerra de Granada; capitulaciones de 1491-1492.",
+     "hasta": 1492,
+     "id": "reconquista",
+     "interludios": [
+      {
+       "anio": 1212,
+       "descripcion": "Pocos meses después de Las Navas, Toledo capituló y el poder almohade se retiró del centro de la península.",
+       "escenario_id": "interludio_1212",
+       "titulo": "La caída de Toledo"
+      },
+      {
+       "anio": 1492,
+       "descripcion": "Las capitulaciones de Santa Fe fijaron las condiciones de la entrega del último baluarte islámico de Iberia.",
+       "escenario_id": "interludio_1492",
+       "titulo": "La entrega de Granada"
+      }
+     ],
+     "nombre": "La Guerra de Granada"
     }
    ],
    "version": 2
@@ -570,6 +607,23 @@
       "Keep the road to Constantinople open."
      ]
     },
+    "alcoraz_1085": {
+     "contexto": "In the summer of 1085, Alfonso I of Aragon and the count of Barcelona mustered their hosts before Alcoraz, where Abu Bakr ibn Umar was besieging the town. The Aragonese and Catalan charge broke the Almoravid camp and opened the way to Zaragoza (1090). There was no crusade at Alcoraz: it was a war between a king, a count and the garrisons the Maghreb kept on the Ebro frontier.",
+     "fecha_texto": "June 1085",
+     "fuente": "Chronicon Adefonsi Imperatoris; Ibn al-Athir, al-Kamil fi al-Tarikh.",
+     "lugar": "Alcoraz (Aragon)",
+     "nombre": "The Battle of Alcoraz",
+     "nota_historica": "The traditional date of the battle, the eve of Saint John, comes from the chronicle of Alfonso I; Ibn al-Athir places it in the summer of 1085. The town did not fall: what was decided was the dispersal of the host and the lifting of the siege.",
+     "nota_mapa": "Alcoraz: the fortified town on the hill, the ridge that overlooks the plain and the hollow through which the Christian host arrived. Tactical scheme, not an archaeological plan.",
+     "objetivos_primarios": [
+      "Aragon and Catalonia: break the siege of the town and scatter the Almoravid host.",
+      "Almoravids: hold the siege of the town and the position over the plain."
+     ],
+     "objetivos_secundarios": [
+      "Keep the road from the town to the plain.",
+      "Keep the ranks in order during the charge."
+     ]
+    },
     "antioquia_1098": {
      "contexto": "Siege of Antioch by the First Crusade (October 1097 – June 1098). The city fell to the Crusaders after a long and difficult siege.",
      "fecha_texto": "October 1097 – June 1098",
@@ -754,6 +808,23 @@
       "Avoid unnecessary destruction of churches."
      ]
     },
+    "granada_1238": {
+     "contexto": "Eight years after the fall of Cordoba (1236), the Nasrid emirate of Granada - founded in 1230 by Ibn al-Ahmar - was still the last bastion of Islamic power in al-Andalus. In November 1238 Ferdinand III of Castile forced the surrender of the city. There was no pitched battle: the siege and the negotiation decided it.",
+     "fecha_texto": "November 1238",
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Ibn Khaldun, Kitab al-Ibar; Chronicles of the War of Granada.",
+     "lugar": "Granada",
+     "nombre": "The First Fall of Granada",
+     "nota_historica": "The surrender of Granada in 1238 was negotiated with guarantees for the population and for their cult. The Nasrid emirate did not disappear: it was restored and held out for almost two more centuries, until the capitulation of 1492.",
+     "nota_mapa": "Granada in 1238: the Alhambra on the hill, the city wall and the Vega, where the besieging army camped. Tactical scheme, not an archaeological plan.",
+     "objetivos_primarios": [
+      "Ferdinand III's host: force the city to capitulate.",
+      "Nasrids: resist until the capitulation is accepted and keep the population safe."
+     ],
+     "objetivos_secundarios": [
+      "Keep the walls and the gates.",
+      "Keep the siege supplied."
+     ]
+    },
     "granada_1492": {
      "contexto": "The War of Granada culminated in the capitulations signed in November 1491 and the surrender of the city on 2 January 1492 to Ferdinand II of Aragon and Isabella I of Castile. The scenario is a siege and a negotiation, not a fantasy battle.",
      "fecha_texto": "2 January 1492",
@@ -862,6 +933,21 @@
      ],
      "objetivos_secundarios": [
       "Meet the sack of 1204 and the birth of the Latin Empire."
+     ]
+    },
+    "interludio_1212": {
+     "contexto": "A few months after Las Navas de Tolosa, the Almohad garrison of Toledo capitulated to Alfonso VIII of Castile and the city passed into Christian hands. The interlude places the political consequence of the battle: the line that divided the peninsula moved two hundred leagues south.",
+     "fecha_texto": "November 1212",
+     "fuente": "Chronicle of Alfonso X, Estoria de Espana; Ibn al-Athir, al-Kamil fi al-Tarikh.",
+     "lugar": "Toledo",
+     "nombre": "The Fall of Toledo",
+     "nota_historica": "The capitulation of Toledo was negotiated with guarantees for the Muslim population and for their cult.",
+     "nota_mapa": "Interlude in Toledo: the surrender of the city. There is no battlefield; the map is the city and its suburb.",
+     "objetivos_primarios": [
+      "Understand the effect of Las Navas: the fall of Toledo and the end of Almohad power in the heart of the peninsula."
+     ],
+     "objetivos_secundarios": [
+      "Learn the fate of the city and of its inhabitants after the capitulation."
      ]
     },
     "interludio_1261": {
@@ -992,6 +1078,23 @@
      "objetivos_secundarios": [
       "Protect the siege engines.",
       "Prevent the desertion of the mercenaries."
+     ]
+    },
+    "navas_tolosa_1212": {
+     "contexto": "On 16 June 1212 the coalition of Castile, Aragon, Navarre and Portugal, with the Templars among their ranks, defeated at Campo de Los Martos the army of the caliph al-Nasir. The defeat opened the gates of Toledo, which the Almohads abandoned in the same year, and broke the power of the caliphate in the peninsula.",
+     "fecha_texto": "16 June 1212",
+     "fuente": "Chronicle of Alfonso X, Estoria de Espana; Ibn al-Athir, al-Kamil fi al-Tarikh; Ibn Idris, Hazawt al-Andalus.",
+     "lugar": "Campo de Los Martos (Jaen)",
+     "nombre": "Las Navas de Tolosa",
+     "nota_historica": "The battle was fought at Campo de Los Martos, beside Las Navas de Tolosa (Jaen). The Christian victory was not a crusade but the victory of the kingdoms of the peninsula; the Hospitallers did not take part in it.",
+     "nota_mapa": "Campo de Los Martos: the pass that climbs towards the fortress, the ridge where the hosts formed their lines and the enemy camp at the foot of the mountain. Tactical scheme, not an archaeological plan.",
+     "objetivos_primarios": [
+      "The Christian coalition: break the Almohad line and take the field of Las Navas.",
+      "Almohads: hold the mountain pass and the camp."
+     ],
+     "objetivos_secundarios": [
+      "Protect the crossbowmen and their reserve.",
+      "Keep the host supplied while the fight lasts."
      ]
     },
     "negroponte_1470": {
@@ -1128,6 +1231,23 @@
       "Hold the castle of Scutari."
      ]
     },
+    "sevilla_1248": {
+     "contexto": "Seville, the largest city of al-Andalus, capitulated to Ferdinand III of Castile on 23 November 1248 after several months of siege. The capitulations kept the population and the church of Seville, which kept its fueros. It was the largest Islamic settlement to fall without a battle in the open field.",
+     "fecha_texto": "23 November 1248",
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Ibn Khaldun, Kitab al-Ibar; Chronicles of the War of Granada.",
+     "lugar": "Seville",
+     "nombre": "The Surrender of Seville",
+     "nota_historica": "The capitulation of Seville was signed on 23 November 1248, after a siege that had begun in May. The city kept its fueros and its cult, and the Muslim population was guaranteed its right to stay.",
+     "nota_mapa": "Seville in 1248: the wall and the Torre del Oro by the Guadalquivir, the suburb of Triana across the river and the besieging camp. Tactical scheme, not an archaeological plan.",
+     "objetivos_primarios": [
+      "Ferdinand III's host: force the capitulation and take the city.",
+      "The Nasrids of Seville: resist the siege and negotiate the capitulation."
+     ],
+     "objetivos_secundarios": [
+      "Keep the walls and the gates of the city.",
+      "Avoid the destruction of the bridges over the Guadalquivir."
+     ]
+    },
     "sirmio_1167": {
      "contexto": "Manuel I won a decisive victory over Hungary at Sirmium, consolidating Komnenian hegemony in the Balkans.",
      "fecha_texto": "8 July 1167",
@@ -1162,6 +1282,16 @@
     }
    },
    "facciones": {
+    "almohades": {
+     "descripcion": "Dynasty that united the Maghreb and al-Andalus under the caliphate of Marrakesh between 1121 and 1269. Their disciplined infantry, their crossbowmen and their cavalry were the ones who fought at Las Navas de Tolosa (1212).",
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Ibn al-Athir, al-Kamil fi al-Tarikh; Chronicle of Alfonso X, Estoria de Espana.",
+     "nombre": "Almohads (12th-13th c.)"
+    },
+    "almoravidos": {
+     "descripcion": "Berber dynasty from the Maghreb that took over al-Andalus between 1086 and 1147. Their army, led by the murabitun, besieged Alcoraz in 1085 and held the Ebro frontier against Aragon and Castile.",
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Ibn Idris, Hazawt al-Andalus; Chronicon Adefonsi Imperatoris.",
+     "nombre": "Almoravids (11th-12th c.)"
+    },
     "bizantinos": {
      "bonificaciones": {
       "diplomacia_comnena": {
@@ -1724,6 +1854,7 @@
     "Almacén imperial": "Imperial Warehouse",
     "Alquería de la Vega": "Vega Farmstead",
     "Carros del bagaje": "Baggage Carts",
+    "Casas del arrabal de Triana": "Houses of the suburb of Triana",
     "Castillo de Otranto": "Castle of Otranto",
     "Castillo de Scutari": "Castle of Scutari",
     "Catedral de Bari": "Cathedral of Bari",
@@ -1731,6 +1862,8 @@
     "Colina alta": "High Hill",
     "Empalizada de la playa": "Beach Palisade",
     "Empalizada del campamento": "Camp Palisade",
+    "Empalizada del campamento almohade": "Palisade of the Almohad camp",
+    "Empalizada del campamento almorávida": "Palisade of the Almoravid camp",
     "Empalizada del campamento bizantino": "Byzantine Camp Palisade",
     "Empalizada húngara": "Hungarian Palisade",
     "Empalizada pechenega": "Pecheneg Palisade",
@@ -1751,18 +1884,24 @@
     "Muralla de Ronda (oeste)": "Wall of Ronda (west)",
     "Muralla de Scutari (este)": "Wall of Scutari (east)",
     "Muralla de Scutari (oeste)": "Wall of Scutari (west)",
+    "Muralla de Sevilla (oeste)": "Wall of Seville (west)",
+    "Muralla de la Alhambra": "Wall of the Alhambra",
+    "Muralla de la ciudad (este)": "City wall (east)",
+    "Muralla de la ciudad (oeste)": "City wall (west)",
     "Muralla de la puerta (este)": "Gate Wall (east)",
     "Muralla de la puerta (oeste)": "Gate Wall (west)",
     "Muralla de la puerta de Elvira (este)": "Elvira Gate Wall (east)",
     "Muralla de la puerta de Elvira (oeste)": "Elvira Gate Wall (west)",
     "Muralla de la puerta norte (este)": "North Gate Wall (east)",
     "Muralla de la puerta norte (oeste)": "North Gate Wall (west)",
+    "Muralla de la villa de Alcoraz": "Wall of the town of Alcoraz",
     "Muralla de las Blaquernas (este)": "Blachernae Wall (east)",
     "Muralla de las Blaquernas (oeste)": "Blachernae Wall (west)",
     "Muralla sur (este)": "South Wall (east)",
     "Muralla sur (oeste)": "South Wall (west)",
     "Muralla terrestre (tramo este)": "Land Wall (east section)",
     "Muralla terrestre (tramo oeste)": "Land Wall (west section)",
+    "Muro de piedra del campo": "Stone wall of the field",
     "Palacio de Blanquerna": "Palace of Blachernae",
     "Pared rocosa del paso (este)": "Rock Wall of the Pass (east)",
     "Pared rocosa del paso (oeste)": "Rock Wall of the Pass (west)",
@@ -1780,12 +1919,14 @@
     "Rocas de la colina pechenega": "Pecheneg Hill Rocks",
     "Rocas de la colina selyúcida": "Seljuk Hill Rocks",
     "Rocas del camino": "Road Rocks",
-    "Rocas del paso": "Pass Rocks",
+    "Rocas del collado": "Rocks of the ridge",
+    "Rocas del paso": "Rocks of the pass",
     "Santa Sofía": "Hagia Sophia",
     "Torre de la cadena": "Chain Tower",
     "Torre de la fortaleza de Larissa": "Larissa Fortress Tower",
     "Torre de la muralla sur": "South Wall Tower",
-    "Torre de la puerta de San Romano": "Gate of St Romanus Tower"
+    "Torre de la puerta de San Romano": "Gate of St Romanus Tower",
+    "Torre del Oro": "Torre del Oro"
    },
    "puntos": {
     "Alcazaba de Baza": "Citadel of Baza",
@@ -1793,10 +1934,12 @@
     "Alcazaba de Ronda": "Citadel of Ronda",
     "Alhambra": "Alhambra",
     "Almacén imperial": "Imperial Warehouse",
+    "Arrabal de Triana": "Suburb of Triana",
     "Bagaje imperial": "Imperial Baggage",
     "Boca del paso": "Mouth of the Pass",
     "Camino de retirada": "Retreat Road",
     "Camino de socorro": "Relief Road",
+    "Campamento almohade": "Almohad camp",
     "Campamento cristiano": "Christian Camp",
     "Campamento cruzado": "Crusader Camp",
     "Campamento de Nicea": "Nicaean Camp",
@@ -1822,12 +1965,21 @@
     "Colina selyúcida": "Seljuk Hill",
     "Cruce de caminos": "Crossroads",
     "Cuerno de Oro": "Golden Horn",
+    "El collado de Alcoraz": "The ridge of Alcoraz",
+    "El collado de la hondonada": "The ridge of the hollow",
+    "El paso de Las Navas": "The pass of Las Navas",
     "Fortaleza de Larissa": "Fortress of Larissa",
     "Fortaleza de Negroponte": "Fortress of Negroponte",
+    "La Alhambra": "The Alhambra",
+    "La Vega": "The Vega",
+    "La colina de la retirada": "The ridge of the withdrawal",
+    "La villa de Alcoraz": "The town of Alcoraz",
     "Muralla de Baza": "Wall of Baza",
+    "Muralla de Granada": "Wall of Granada",
     "Muralla de Málaga": "Wall of Málaga",
     "Muralla de Negroponte": "Wall of Negroponte",
     "Muralla de Scutari": "Wall of Scutari",
+    "Muralla de Sevilla": "Wall of Seville",
     "Muralla terrestre": "Land Wall",
     "Muralla urbana": "City Wall",
     "Palacio de Blanquerna": "Palace of Blachernae",
@@ -1853,6 +2005,7 @@
     "Salida del valle": "Valley Exit",
     "Santa Sofía": "Hagia Sophia",
     "Torre de la cadena": "Chain Tower",
+    "Torre del Oro": "Torre del Oro",
     "Vado de Beroia": "Ford of Beroia",
     "Vado del Danubio": "Danube Ford",
     "Vado del Meandro": "Maeander Ford",
@@ -1876,6 +2029,11 @@
      "fuente": "Byzantine siegecraft treatises; siege chronicles.",
      "nombre": "Siege ram",
      "notas": "Ram with mantlet and crew. It is not gunpowder artillery; used against gates and weak walls."
+    },
+    "arquero_almoravida": {
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Chronicle of Alfonso X, Estoria de Espana.",
+     "nombre": "Almoravid archer",
+     "notas": "Bowman. The bow was the usual weapon of Islamic infantry; the crossbow does not appear in the Almoravid host of 1085."
     },
     "arquero_caballo_cumano": {
      "fuente": "Alexiad; Cuman sources.",
@@ -1927,6 +2085,11 @@
      "nombre": "Azap",
      "notas": "Light garrison and assault infantry."
     },
+    "ballestero_almohade": {
+     "fuente": "Chronicle of Alfonso X, Estoria de Espana; Ibn al-Athir, al-Kamil fi al-Tarikh.",
+     "nombre": "Almohad crossbowman",
+     "notas": "Crossbow shooter. The Almohads used the crossbow systematically; their crossbow infantry was the one that broke the Christian line at Las Navas de Tolosa (1212)."
+    },
     "ballestero_epirota": {
      "fuente": "Chronicles of Epirus and Nicaea.",
      "nombre": "Epirote crossbowman",
@@ -1971,6 +2134,16 @@
      "fuente": "Tursun Beg, History of Mehmed the Conqueror.",
      "nombre": "Bostanci",
      "notas": "Palace infantry formed by the sultan's gardeners, with garrison and escort duties."
+    },
+    "caballero_almohade": {
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Ibn al-Athir, al-Kamil fi al-Tarikh.",
+     "nombre": "Almohad knight",
+     "notas": "Heavy cavalry of the Almohad caliphate, with lance and sword, organised in units that fought in formation rather than in a loose melee."
+    },
+    "caballero_almoravida": {
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Ibn Khaldun, Kitab al-Ibar.",
+     "nombre": "Almoravid knight",
+     "notas": "Heavy lancer with lance and sword. The murabitun, warriors in the service of the Almoravid sultans, were the core of their army."
     },
     "caballero_epirota": {
      "fuente": "Chronicles of Epirus and Nicaea.",
@@ -2077,6 +2250,11 @@
      "nombre": "Man-at-arms",
      "notas": "Professional heavy infantry of the late Middle Ages."
     },
+    "hondero_almohade": {
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Ibn Khaldun, Kitab al-Ibar.",
+     "nombre": "Almohad slinger",
+     "notas": "Slinger: the sling was the weapon of light Andalusi infantry, used to harry without exposing itself."
+    },
     "hondero_granadino": {
      "fuente": "Chronicles of the War of Granada.",
      "nombre": "Granadan slinger",
@@ -2086,6 +2264,16 @@
      "fuente": "Rule of the Order of St John; crusade chronicles.",
      "nombre": "Hospitaller knight",
      "notas": "Order of St John, recognised in 1113 and with a military role from the 1120s. No documented official contingent in the Fourth Crusade of 1204; this campaign does not include any specific action by the order."
+    },
+    "infante_almohade": {
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Ibn Khaldun, Kitab al-Ibar.",
+     "nombre": "Almohad infantryman",
+     "notas": "Light infantryman with lance and sword, able to receive a cavalry charge and to counterattack in formation."
+    },
+    "infante_almoravida": {
+     "fuente": "Ibn Idris, Hazawt al-Andalus; Ibn al-Athir, al-Kamil fi al-Tarikh.",
+     "nombre": "Almoravid infantryman",
+     "notas": "Light infantryman with lance and sword, supported by his cavalry. The Almoravid army combined disciplined infantry with horsemen."
     },
     "infanteria_cumana": {
      "fuente": "Simon of Kéza, Gesta Hungarorum; Chronicle of the 1043 campaign.",
@@ -2126,6 +2314,16 @@
      "fuente": "Castilian and Aragonese chronicles.",
      "nombre": "Jinete (light horseman)",
      "notas": "Hispanic light javelin cavalry; characteristic of the Iberian kingdoms."
+    },
+    "jinete_almohade": {
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Chronicle of Alfonso X, Estoria de Espana.",
+     "nombre": "Almohad rider",
+     "notas": "Light cavalryman with javelin and sword, used for harassing columns and flanking the Christian lines."
+    },
+    "jinete_almoravida": {
+     "fuente": "Ibn al-Athir, al-Kamil fi al-Tarikh; Chronicle of Alfonso I.",
+     "nombre": "Almoravid rider",
+     "notas": "Light cavalryman with javelin and sword. Almoravid hosts skirmished before charging: the light horse harried and withdrew while the heavy cavalry decided the clash."
     },
     "jinete_granadino": {
      "fuente": "Chronicles of the War of Granada.",
@@ -3531,6 +3729,162 @@
        "variantes": {
         "bizantinos": "comneno",
         "normandos": "guiscardo"
+       }
+      },
+      {
+       "anio": 1085,
+       "bandos": [
+        {
+         "enemigo": [
+          "almoravidos"
+         ],
+         "jugador": [
+          "occidentales"
+         ]
+        },
+        {
+         "enemigo": [
+          "occidentales"
+         ],
+         "jugador": [
+          "almoravidos"
+         ]
+        }
+       ],
+       "contexto": "El verano de 1085, Alfonso I de Aragón y el conde de Barcelona reunieron sus huestes frente a Alcoraz, donde Abū Bakr ibn ʿUmar mantenía el cerco de la villa. La carga aragonesa y barcelonesa rompió el campamento almorávida y abrió la vía a Zaragoza (1090). No hubo cruzada en Alcoraz: fue una guerra entre un rey, un conde y las guarniciones que el Magreb mantenía en la frontera del Ebro.",
+       "enemigos": [
+        "almoravidos"
+       ],
+       "facciones": [
+        "occidentales",
+        "almoravidos"
+       ],
+       "facciones_jugables": [
+        "occidentales",
+        "almoravidos"
+       ],
+       "fecha_texto": "junio de 1085",
+       "fuente": "Chronicon Adefonsi Imperatoris; Ibn al-Athīr, al-Kāmil fī al-Tārīkh.",
+       "id": "alcoraz_1085",
+       "layout": "campo",
+       "lugar": "Alcoraz (Aragón)",
+       "mapa_id": "alcoraz",
+       "mapa_obstaculos": [
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Muralla de la villa de Alcoraz",
+         "sx": 6,
+         "sy": 2.6,
+         "sz": 1.0,
+         "techo": false,
+         "x": -20,
+         "y": 1.3,
+         "z": 17
+        },
+        {
+         "cobertura": "media",
+         "material": "piedra_oscura",
+         "nombre": "Rocas del collado",
+         "sx": 4,
+         "sy": 2.5,
+         "sz": 3,
+         "techo": false,
+         "x": 8,
+         "y": 1.25,
+         "z": -12
+        },
+        {
+         "cobertura": "ligera",
+         "material": "madera",
+         "nombre": "Empalizada del campamento almorávida",
+         "sx": 7,
+         "sy": 1.6,
+         "sz": 0.5,
+         "techo": false,
+         "x": 24,
+         "y": 0.8,
+         "z": -24
+        }
+       ],
+       "nombre": "La batalla de Alcoraz",
+       "nota_historica": "La fecha tradicional de la batalla, la víspera de San Juan, procede de la crónica de Alfonso I; Ibn al-Athīr la sitúa en el verano de 1085. La villa no cayó: lo que se decidió fue la dispersión de la hueste y el levantamiento del cerco.",
+       "nota_mapa": "Alcoraz: la villa fortificada sobre la loma, el collado que domina el llano y la hondonada por la que llegó la hueste cristiana. Esquema táctico, no plano arqueológico.",
+       "objetivos_primarios": [
+        "Aragón y Cataluña: romper el cerco de la villa y dispersar la hueste almorávida.",
+        "Almorávides: sostener el cerco de la villa y la posición sobre el llano."
+       ],
+       "objetivos_secundarios": [
+        "Mantener el paso de la villa al llano.",
+        "Conservar el orden de las filas durante la carga."
+       ],
+       "puntos": [
+        {
+         "id": "villa_alcoraz",
+         "nombre": "La villa de Alcoraz",
+         "radio": 8,
+         "tipo": "aldea",
+         "x": -20,
+         "z": 14
+        },
+        {
+         "id": "collado_alcoraz",
+         "nombre": "El collado de Alcoraz",
+         "radio": 9,
+         "tipo": "colina",
+         "x": 12,
+         "z": -12
+        },
+        {
+         "id": "hondonada",
+         "nombre": "El collado de la hondonada",
+         "radio": 10,
+         "tipo": "colina",
+         "x": 0,
+         "z": 20
+        }
+       ],
+       "reglas_secundarias": [
+        {
+         "condicion": {
+          "punto": "villa_alcoraz",
+          "tipo": "controlar_punto"
+         },
+         "objetivo": 0
+        },
+        {
+         "condicion": {
+          "minimo": 1,
+          "tipo": "conservar_unidad",
+          "unidad": "caballero_feudal"
+         },
+         "objetivo": 1
+        }
+       ],
+       "tipo": "batalla",
+       "unidades_disponibles": [
+        "caballero_feudal",
+        "sargento_occidental",
+        "arquero_occidental",
+        "caballero_almoravida",
+        "jinete_almoravida",
+        "infante_almoravida",
+        "arquero_almoravida"
+       ],
+       "unidades_prohibidas": [
+        "ballestero_occidental",
+        "milicia_concejil",
+        "piquero",
+        "arquero_largo",
+        "hombre_de_armas",
+        "templario",
+        "hospitalario",
+        "teutonico",
+        "trabuquete_castellano"
+       ],
+       "variantes": {
+        "almoravidos": "almoravid",
+        "occidentales": "aragon"
        }
       },
       {
@@ -5574,6 +5928,522 @@
        }
       },
       {
+       "anio": 1212,
+       "bandos": [
+        {
+         "enemigo": [
+          "almohades"
+         ],
+         "jugador": [
+          "occidentales",
+          "latinos"
+         ]
+        },
+        {
+         "enemigo": [
+          "occidentales",
+          "latinos"
+         ],
+         "jugador": [
+          "almohades"
+         ]
+        }
+       ],
+       "contexto": "El 16 de junio de 1212, la coalición de Castilla, Aragón, Navarra y Portugal, con los templarios entre sus filas, venció en el Campo de Los Martos al ejército del califa al-Nasīr. La derrota abrió las puertas de Toledo, que los almohades abandonaron ese mismo año, y rompió el poder del califado en la península.",
+       "enemigos": [
+        "almohades"
+       ],
+       "facciones": [
+        "occidentales",
+        "latinos",
+        "almohades"
+       ],
+       "facciones_jugables": [
+        "occidentales",
+        "almohades"
+       ],
+       "fecha_texto": "16 de junio de 1212",
+       "fuente": "Crónica de Alfonso X, Estoria de España; Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Ibn ʿIdrīs, Ḥazawt al-Andalus.",
+       "id": "navas_tolosa_1212",
+       "layout": "paso",
+       "lugar": "Campo de Los Martos (Jaén)",
+       "mapa_id": "navas_tolosa",
+       "mapa_obstaculos": [
+        {
+         "cobertura": "media",
+         "material": "piedra_oscura",
+         "nombre": "Rocas del paso",
+         "sx": 8,
+         "sy": 2.5,
+         "sz": 3,
+         "techo": false,
+         "x": 0,
+         "y": 1.25,
+         "z": 16
+        },
+        {
+         "cobertura": "media",
+         "material": "piedra",
+         "nombre": "Muro de piedra del campo",
+         "sx": 5,
+         "sy": 2.4,
+         "sz": 1.0,
+         "techo": false,
+         "x": 0,
+         "y": 1.2,
+         "z": 23
+        },
+        {
+         "cobertura": "ligera",
+         "material": "madera",
+         "nombre": "Empalizada del campamento almohade",
+         "sx": 8,
+         "sy": 1.6,
+         "sz": 0.5,
+         "techo": false,
+         "x": 24,
+         "y": 0.8,
+         "z": -19
+        }
+       ],
+       "nombre": "Las Navas de Tolosa",
+       "nota_historica": "La batalla se libró en el Campo de Los Martos, junto a Las Navas de Tolosa (Jaén). La victoria no fue la de una cruzada, sino la de los reinos de la península; los hospitalarios no participaron en ella.",
+       "nota_mapa": "El campo de Los Martos: el paso que sube hacia la fortaleza, la colina donde se formaron las líneas cristianas y el campamento del enemigo. Esquema táctico, no plano arqueológico.",
+       "objetivos_primarios": [
+        "La coalición cristiana: quebrar la línea almohade y tomar el campo de Las Navas.",
+        "Almohades: conservar el paso de la montaña y el campamento."
+       ],
+       "objetivos_secundarios": [
+        "Proteger a los ballesteros y su reserva.",
+        "Mantener el aprovisionamiento de la hueste mientras dura el combate."
+       ],
+       "puntos": [
+        {
+         "id": "paso_tolosa",
+         "nombre": "El paso de Las Navas",
+         "radio": 9,
+         "tipo": "colina",
+         "x": 0,
+         "z": 20
+        },
+        {
+         "id": "campamento_almohade",
+         "nombre": "Campamento almohade",
+         "radio": 9,
+         "tipo": "campamento",
+         "x": 26,
+         "z": -16
+        },
+        {
+         "id": "colina_cruzada",
+         "nombre": "La colina de la retirada",
+         "radio": 8,
+         "tipo": "colina",
+         "x": -22,
+         "z": -18
+        }
+       ],
+       "reglas_secundarias": [
+        {
+         "condicion": {
+          "punto": "paso_tolosa",
+          "tipo": "controlar_punto"
+         },
+         "objetivo": 0
+        },
+        {
+         "condicion": {
+          "minimo": 1,
+          "tipo": "conservar_unidad",
+          "unidad": "caballero_feudal"
+         },
+         "objetivo": 1
+        }
+       ],
+       "tipo": "batalla",
+       "unidades_disponibles": [
+        "caballero_feudal",
+        "sargento_occidental",
+        "arquero_occidental",
+        "ballestero_occidental",
+        "caballero_latino",
+        "sargento_latino",
+        "templario",
+        "caballero_almohade",
+        "jinete_almohade",
+        "infante_almohade",
+        "ballestero_almohade",
+        "hondero_almohade"
+       ],
+       "unidades_prohibidas": [
+        "piquero",
+        "arquero_largo",
+        "hombre_de_armas",
+        "jinete",
+        "milicia_concejil",
+        "hospitalario",
+        "teutonico",
+        "trabuquete_castellano"
+       ],
+       "variantes": {
+        "almohades": "almohade",
+        "latinos": "cruzada",
+        "occidentales": "castilla"
+       }
+      },
+      {
+       "anio": 1212,
+       "bandos": [],
+       "contexto": "Pocos meses después de Las Navas de Tolosa, las guarniciones almohades de Toledo capitularon ante Alfonso VIII de Castilla y la ciudad pasó a manos cristianas. El interludio sitúa la consecuencia política de la batalla: la línea que dividía la península se desplazó doscientas leguas al sur.",
+       "enemigos": [],
+       "facciones": [],
+       "facciones_jugables": [],
+       "fecha_texto": "noviembre de 1212",
+       "fuente": "Crónica de Alfonso X, Estoria de España; Ibn al-Athīr, al-Kāmil fī al-Tārīkh.",
+       "id": "interludio_1212",
+       "layout": "campo",
+       "lugar": "Toledo",
+       "mapa_id": "",
+       "mapa_obstaculos": [],
+       "nombre": "La caída de Toledo",
+       "nota_historica": "La capitulación de Toledo se negoció con garantías para la población musulmana y para su culto.",
+       "nota_mapa": "Interludio en Toledo: la capitulación de la ciudad. No hay campo de batalla; el mapa es la ciudad y el arrabal.",
+       "objetivos_primarios": [
+        "Entender el efecto de Las Navas: la caída de Toledo y el fin del poder almohade en el centro de la península."
+       ],
+       "objetivos_secundarios": [
+        "Conocer el destino de la ciudad y de sus habitantes tras la capitulación."
+       ],
+       "puntos": [],
+       "reglas_secundarias": [],
+       "tipo": "interludio",
+       "unidades_disponibles": [],
+       "unidades_prohibidas": [],
+       "variantes": {}
+      },
+      {
+       "anio": 1238,
+       "bandos": [
+        {
+         "enemigo": [
+          "granadinos"
+         ],
+         "jugador": [
+          "occidentales"
+         ]
+        },
+        {
+         "enemigo": [
+          "occidentales"
+         ],
+         "jugador": [
+          "granadinos"
+         ]
+        }
+       ],
+       "contexto": "Ocho años después de la caída de Córdoba (1236), el emirato nazarí de Granada —fundado en 1230 por Ibn al-Ahmar— seguía siendo el último baluarte del poder islámico en al-Andalus. En noviembre de 1238 Fernando III de Castilla forzó la rendición de la ciudad. No hubo batalla campal: el resultado lo decidieron el asedio y la negociación.",
+       "enemigos": [
+        "granadinos"
+       ],
+       "facciones": [
+        "occidentales",
+        "granadinos"
+       ],
+       "facciones_jugables": [
+        "occidentales",
+        "granadinos"
+       ],
+       "fecha_texto": "noviembre de 1238",
+       "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Ibn Khaldūn, Kitāb al-ʿIbar; Crónicas de la Guerra de Granada.",
+       "id": "granada_1238",
+       "layout": "ciudad",
+       "lugar": "Granada",
+       "mapa_id": "ciudad_amurallada",
+       "mapa_obstaculos": [
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Muralla de la Alhambra",
+         "sx": 6,
+         "sy": 3.2,
+         "sz": 1.2,
+         "techo": true,
+         "x": 12,
+         "y": 1.6,
+         "z": -13
+        },
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Muralla de la ciudad (oeste)",
+         "sx": 5,
+         "sy": 3,
+         "sz": 1,
+         "techo": false,
+         "x": 0,
+         "y": 1.5,
+         "z": 7
+        },
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Muralla de la ciudad (este)",
+         "sx": 5,
+         "sy": 3,
+         "sz": 1,
+         "techo": false,
+         "x": 0,
+         "y": 1.5,
+         "z": 13
+        }
+       ],
+       "nombre": "La primera caída de Granada",
+       "nota_historica": "La rendición de Granada en 1238 se pactó con garantías para la población y para el culto. El emirato nazarí no desapareció: se reconstituyó y resistió casi doscientos años más, hasta la capitulación de 1492.",
+       "nota_mapa": "Granada en 1238: la Alhambra sobre la loma, la muralla de la ciudad y la Vega, donde se acampó el ejército de asedio. Esquema táctico, no plano arqueológico.",
+       "objetivos_primarios": [
+        "La hueste de Fernando III: forzar la capitulación de la ciudad.",
+        "Nazaríes: resistir hasta que se acepte la capitulación y conservar a la población."
+       ],
+       "objetivos_secundarios": [
+        "Conservar las murallas y las puertas.",
+        "Mantener el suministro del asedio."
+       ],
+       "puntos": [
+        {
+         "id": "alhambra_1238",
+         "nombre": "La Alhambra",
+         "radio": 9,
+         "tipo": "palacio",
+         "x": 12,
+         "z": -10
+        },
+        {
+         "id": "muralla_granada",
+         "nombre": "Muralla de Granada",
+         "radio": 8,
+         "tipo": "muralla",
+         "x": 0,
+         "z": 10
+        },
+        {
+         "id": "vega_1238",
+         "nombre": "La Vega",
+         "radio": 9,
+         "tipo": "campamento",
+         "x": -22,
+         "z": 20
+        }
+       ],
+       "reglas_secundarias": [
+        {
+         "condicion": {
+          "punto": "muralla_granada",
+          "tipo": "controlar_punto"
+         },
+         "objetivo": 0
+        },
+        {
+         "condicion": {
+          "minimo": 1,
+          "tipo": "conservar_unidad",
+          "unidad": "caballero_nazari"
+         },
+         "objetivo": 1
+        }
+       ],
+       "tipo": "asedio",
+       "unidades_disponibles": [
+        "caballero_feudal",
+        "sargento_occidental",
+        "arquero_occidental",
+        "ballestero_occidental",
+        "caballero_nazari",
+        "arquero_nazari",
+        "jinete_granadino",
+        "ballestero_granadino",
+        "peon_granadino",
+        "hondero_granadino"
+       ],
+       "unidades_prohibidas": [
+        "piquero",
+        "arquero_largo",
+        "hombre_de_armas",
+        "jinete",
+        "milicia_concejil",
+        "templario",
+        "hospitalario",
+        "teutonico",
+        "trabuquete_castellano",
+        "caballero_latino",
+        "sargento_latino"
+       ],
+       "variantes": {
+        "granadinos": "nazarí",
+        "occidentales": "castilla"
+       }
+      },
+      {
+       "anio": 1248,
+       "bandos": [
+        {
+         "enemigo": [
+          "granadinos"
+         ],
+         "jugador": [
+          "occidentales"
+         ]
+        },
+        {
+         "enemigo": [
+          "occidentales"
+         ],
+         "jugador": [
+          "granadinos"
+         ]
+        }
+       ],
+       "contexto": "Sevilla, la mayor ciudad de al-Andalus, capituló ante Fernando III de Castilla el 23 de noviembre de 1248, tras varios meses de asedio. Las capitulaciones conservaron a la población y a la iglesia de Sevilla, que conservó sus fueros. Fue el mayor asentamiento islámico que cayó sin una batalla en campo abierto.",
+       "enemigos": [
+        "granadinos"
+       ],
+       "facciones": [
+        "occidentales",
+        "granadinos"
+       ],
+       "facciones_jugables": [
+        "occidentales",
+        "granadinos"
+       ],
+       "fecha_texto": "23 de noviembre de 1248",
+       "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Ibn Khaldūn, Kitāb al-ʿIbar; Crónicas de la Guerra de Granada.",
+       "id": "sevilla_1248",
+       "layout": "ciudad",
+       "lugar": "Sevilla",
+       "mapa_id": "ciudad_amurallada",
+       "mapa_obstaculos": [
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Muralla de Sevilla (oeste)",
+         "sx": 5,
+         "sy": 3,
+         "sz": 1,
+         "techo": false,
+         "x": 0,
+         "y": 1.5,
+         "z": 5
+        },
+        {
+         "cobertura": "pesada",
+         "material": "piedra",
+         "nombre": "Torre del Oro",
+         "sx": 3.5,
+         "sy": 4.5,
+         "sz": 3.5,
+         "techo": true,
+         "x": -18,
+         "y": 2.25,
+         "z": -12
+        },
+        {
+         "cobertura": "ligera",
+         "material": "madera",
+         "nombre": "Casas del arrabal de Triana",
+         "sx": 6,
+         "sy": 3,
+         "sz": 4,
+         "techo": true,
+         "x": 22,
+         "y": 1.5,
+         "z": -22
+        }
+       ],
+       "nombre": "La rendición de Sevilla",
+       "nota_historica": "La capitulación de Sevilla se firmó el 23 de noviembre de 1248, tras un asedio que había comenzado en mayo. La ciudad conservó sus fueros y su culto, y la población musulmana tuvo garantizado su derecho a permanecer.",
+       "nota_mapa": "Sevilla en 1248: la muralla y la Torre del Oro junto al Guadalquivir, el arrabal de Triana al otro lado del río y el campamento de asedio. Esquema táctico, no plano arqueológico.",
+       "objetivos_primarios": [
+        "La hueste de Fernando III: forzar la capitulación y tomar la ciudad.",
+        "Nazaríes de Sevilla: resistir el asedio y negociar la capitulación."
+       ],
+       "objetivos_secundarios": [
+        "Conservar las murallas y las puertas de la ciudad.",
+        "Evitar la destrucción de los puentes sobre el Guadalquivir."
+       ],
+       "puntos": [
+        {
+         "id": "muralla_sevilla",
+         "nombre": "Muralla de Sevilla",
+         "radio": 8,
+         "tipo": "muralla",
+         "x": 0,
+         "z": 8
+        },
+        {
+         "id": "torre_del_oro",
+         "nombre": "Torre del Oro",
+         "radio": 7,
+         "tipo": "puerto",
+         "x": -14,
+         "z": -12
+        },
+        {
+         "id": "arrabal",
+         "nombre": "Arrabal de Triana",
+         "radio": 9,
+         "tipo": "aldea",
+         "x": 22,
+         "z": -18
+        }
+       ],
+       "reglas_secundarias": [
+        {
+         "condicion": {
+          "punto": "muralla_sevilla",
+          "tipo": "controlar_punto"
+         },
+         "objetivo": 0
+        },
+        {
+         "condicion": {
+          "minimo": 1,
+          "tipo": "conservar_unidad",
+          "unidad": "caballero_nazari"
+         },
+         "objetivo": 1
+        }
+       ],
+       "tipo": "asedio",
+       "unidades_disponibles": [
+        "caballero_feudal",
+        "sargento_occidental",
+        "arquero_occidental",
+        "ballestero_occidental",
+        "caballero_nazari",
+        "arquero_nazari",
+        "jinete_granadino",
+        "ballestero_granadino",
+        "peon_granadino",
+        "hondero_granadino"
+       ],
+       "unidades_prohibidas": [
+        "piquero",
+        "arquero_largo",
+        "hombre_de_armas",
+        "jinete",
+        "milicia_concejil",
+        "templario",
+        "hospitalario",
+        "teutonico",
+        "trabuquete_castellano",
+        "caballero_latino",
+        "sargento_latino"
+       ],
+       "variantes": {
+        "granadinos": "nazarí",
+        "occidentales": "castilla"
+       }
+      },
+      {
        "anio": 1259,
        "bandos": [
         {
@@ -7380,7 +8250,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "bonificaciones": [
@@ -7497,6 +8369,36 @@
     },
     {
      "actos": [
+      2
+     ],
+     "bonificaciones": [],
+     "descripcion": "Dinastía berberisca del Magreb que tomó al-Andalus entre 1086 y 1147. Su hueste, dirigida por los murid murābiṭūn, puso sitio a Alcoraz en 1085 y sostuvo la frontera del Ebro frente a Aragón y Castilla.",
+     "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Ibn ʿIdrīs, Ḥazawt al-Andalus; Chronicon Adefonsi Imperatoris.",
+     "id": "almoravidos",
+     "jugable": true,
+     "nombre": "Almorávides (s. XI-XII)",
+     "variantes": [
+      "almoravid"
+     ]
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "bonificaciones": [],
+     "descripcion": "Dinastía que unificó el Magreb y al-Andalus bajo el califato de Marrakech entre 1121 y 1269. Su infantería disciplinada, sus ballesteros y su caballería fueron los que contendieron en Las Navas de Tolosa (1212).",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Crónica de Alfonso X, Estoria de España.",
+     "id": "almohades",
+     "jugable": true,
+     "nombre": "Almohades (s. XII-XIII)",
+     "variantes": [
+      "almohade"
+     ]
+    },
+    {
+     "actos": [
+      4,
       5
      ],
      "bonificaciones": [],
@@ -7505,7 +8407,9 @@
      "id": "granadinos",
      "jugable": false,
      "nombre": "Emirato Nazarí de Granada",
-     "variantes": []
+     "variantes": [
+      "nazarí"
+     ]
     }
    ],
    "version": 2
@@ -8243,7 +9147,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "descripcion": "Carga de caballeros feudales; depende de la cohesión y del terreno.",
@@ -8278,6 +9184,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "descripcion": "Caballería ligera hispánica que hostiga con jabalinas y evita el cuerpo a cuerpo.",
@@ -8493,7 +9400,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "descripcion": "Infantería de sargentos, hombres de armas y milicias forma una línea de escudos y lanzas.",
@@ -9057,7 +9966,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "descripcion": "El escudero acompana al caballero: su lanza sostiene la linea de carga.",
@@ -9195,6 +10106,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "descripcion": "Los arqueros nazaris hostigan la frontera: dano de distancia y supresion.",
@@ -9263,6 +10175,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "descripcion": "La caballeria nazari carga con lanza y arco: dano alto y desorienta en la retirada.",
@@ -11790,6 +12703,226 @@
        "z_inicio": -30
       }
      ]
+    },
+    {
+     "areas": [
+      {
+       "area": "bosque",
+       "vertices": [
+        [
+         -46,
+         34
+        ],
+        [
+         -34,
+         34
+        ],
+        [
+         -34,
+         22
+        ],
+        [
+         -46,
+         22
+        ]
+       ]
+      },
+      {
+       "area": "campamento",
+       "vertices": [
+        [
+         34,
+         -34
+        ],
+        [
+         22,
+         -34
+        ],
+        [
+         22,
+         -22
+        ],
+        [
+         34,
+         -22
+        ]
+       ]
+      }
+     ],
+     "despliegue": [
+      {
+       "bando": "jugador",
+       "id": "alcoraz_jugador",
+       "orientacion": 0,
+       "radio": 10,
+       "x": -26,
+       "z": 26
+      },
+      {
+       "bando": "enemigo",
+       "id": "alcoraz_enemigo",
+       "orientacion": 180,
+       "radio": 11,
+       "x": 24,
+       "z": -24
+      }
+     ],
+     "fuente": "Crónica de Alfonso I (Chronicon Adefonsi Imperatoris); Ibn al-Athīr, al-Kāmil fī al-Tārīkh. La topografía es un esquema táctico.",
+     "id": "alcoraz",
+     "layout": "campo",
+     "nombre": "Alcoraz 1085",
+     "nota_mapa": "Alcoraz en 1085: la villa fortificada sobre la loma al noroeste, el collado que domina el llano al sureste y la hondonada por la que se retiró la hueste. La topografía es un esquema táctico para jugar la batalla, no una restitución del terreno.",
+     "regiones": [
+      {
+       "superficie": "hierba",
+       "x_max": 60,
+       "x_min": -60,
+       "z_max": 60,
+       "z_min": -60
+      },
+      {
+       "superficie": "tierra",
+       "x_max": 34,
+       "x_min": -34,
+       "z_max": 20,
+       "z_min": -20
+      },
+      {
+       "superficie": "piedra",
+       "x_max": -14,
+       "x_min": -26,
+       "z_max": 20,
+       "z_min": 8
+      }
+     ],
+     "trazados": [
+      {
+       "ancho": 6,
+       "elemento": "camino",
+       "x_fin": 6,
+       "x_inicio": -20,
+       "z_fin": -2,
+       "z_inicio": 18
+      },
+      {
+       "ancho": 7,
+       "elemento": "vado",
+       "x_fin": 22,
+       "x_inicio": -6,
+       "z_fin": -6,
+       "z_inicio": -14
+      }
+     ]
+    },
+    {
+     "areas": [
+      {
+       "area": "bosque",
+       "vertices": [
+        [
+         -50,
+         40
+        ],
+        [
+         -36,
+         40
+        ],
+        [
+         -36,
+         26
+        ],
+        [
+         -50,
+         26
+        ]
+       ]
+      },
+      {
+       "area": "campamento",
+       "vertices": [
+        [
+         30,
+         -36
+        ],
+        [
+         18,
+         -36
+        ],
+        [
+         18,
+         -24
+        ],
+        [
+         30,
+         -24
+        ]
+       ]
+      }
+     ],
+     "despliegue": [
+      {
+       "bando": "jugador",
+       "id": "navas_jugador",
+       "orientacion": 0,
+       "radio": 11,
+       "x": -14,
+       "z": 38
+      },
+      {
+       "bando": "enemigo",
+       "id": "navas_enemigo",
+       "orientacion": 180,
+       "radio": 12,
+       "x": 26,
+       "z": -22
+      }
+     ],
+     "fuente": "Crónica de Alfonso X, Estoria de España; Ibn al-Athīr, al-Kāmil fī al-Tārīkh. La topografía es un esquema táctico.",
+     "id": "navas_tolosa",
+     "layout": "paso",
+     "nombre": "Las Navas de Tolosa 1212",
+     "nota_mapa": "El campo de Los Martos: el paso que sube hacia la fortaleza de Las Navas, la colina donde las huestes formaron sus líneas y el campamento almohade al pie de la montaña. Esquema táctico, no plano arqueológico.",
+     "regiones": [
+      {
+       "superficie": "piedra",
+       "x_max": 60,
+       "x_min": -60,
+       "z_max": 60,
+       "z_min": -60
+      },
+      {
+       "superficie": "tierra",
+       "x_max": 22,
+       "x_min": -22,
+       "z_max": 14,
+       "z_min": -18
+      },
+      {
+       "superficie": "hierba",
+       "x_max": -20,
+       "x_min": -50,
+       "z_max": 50,
+       "z_min": 22
+      }
+     ],
+     "trazados": [
+      {
+       "ancho": 7,
+       "elemento": "camino",
+       "x_fin": -2,
+       "x_inicio": -10,
+       "z_fin": 6,
+       "z_inicio": 46
+      },
+      {
+       "ancho": 8,
+       "elemento": "vado",
+       "x_fin": 18,
+       "x_inicio": -4,
+       "z_fin": 4,
+       "z_inicio": -2
+      }
+     ]
     }
    ],
    "version": 2
@@ -13612,7 +14745,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -13660,7 +14795,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -13708,7 +14845,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -13753,7 +14892,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -13798,6 +14939,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -13849,7 +14991,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -14909,6 +16053,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -14960,6 +16105,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -15004,6 +16150,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -15049,6 +16196,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -15634,7 +16782,9 @@
     },
     {
      "actos": [
+      2,
       3,
+      4,
       5
      ],
      "armas": [
@@ -16037,6 +17187,7 @@
     },
     {
      "actos": [
+      4,
       5
      ],
      "armas": [
@@ -16084,6 +17235,422 @@
     },
     {
      "actos": [
+      2
+     ],
+     "armas": [
+      "lanza",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 1.6,
+      "armadura": 8,
+      "cadencia": 1.0,
+      "dano": 22,
+      "moral": 110,
+      "salud": 160,
+      "supresion": 0.9,
+      "velocidad": 6.0
+     },
+     "categoria": "caballeria_pesada",
+     "coste": {
+      "municiones": 25,
+      "piedad": 0,
+      "reclutas": 190,
+      "suministros": 25
+     },
+     "desde": 1054,
+     "disponible_campana": true,
+     "faccion": "almoravidos",
+     "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Ibn Khaldūn, Kitāb al-ʿIbar.",
+     "habilidades": [],
+     "hasta": 1147,
+     "id": "caballero_almoravida",
+     "nombre": "Caballero almorávida",
+     "notas": "Jinete pesado con lanza y espada. Los murābiṭūn, jinetes de guerra al servicio de los sultanatos almorávidas, eran el núcleo de su ejército.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 2.4,
+       "cadencia": 1.0,
+       "dano": 22
+      },
+      "distancia": null,
+      "tipo": "melee"
+     }
+    },
+    {
+     "actos": [
+      2
+     ],
+     "armas": [
+      "javalina",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 20.0,
+      "armadura": 2,
+      "cadencia": 0.8,
+      "dano": 7,
+      "moral": 90,
+      "salud": 100,
+      "supresion": 1.0,
+      "velocidad": 6.8
+     },
+     "categoria": "caballeria_ligera",
+     "coste": {
+      "municiones": 15,
+      "piedad": 0,
+      "reclutas": 130,
+      "suministros": 15
+     },
+     "desde": 1054,
+     "disponible_campana": true,
+     "faccion": "almoravidos",
+     "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Crónica de Alfonso I.",
+     "habilidades": [],
+     "hasta": 1147,
+     "id": "jinete_almoravida",
+     "nombre": "Jinete almorávida",
+     "notas": "Jinete ligero con javalina y espada. Las huestes almorávidas atacaban en escaramuza antes de cargar: el jinete ligero hostigaba y se retiraba mientras la caballería pesada decidía el choque.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 1.6,
+       "cadencia": 1.0,
+       "dano": 14.0
+      },
+      "distancia": {
+       "alcance": 9.0,
+       "cadencia": 0.45,
+       "dano": 12.0
+      },
+      "tipo": "mixto"
+     }
+    },
+    {
+     "actos": [
+      2
+     ],
+     "armas": [
+      "lanza",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 1.0,
+      "armadura": 2,
+      "cadencia": 1.2,
+      "dano": 10,
+      "moral": 90,
+      "salud": 90,
+      "supresion": 0.8,
+      "velocidad": 3.6
+     },
+     "categoria": "infanteria_ligera",
+     "coste": {
+      "municiones": 5,
+      "piedad": 0,
+      "reclutas": 80,
+      "suministros": 0
+     },
+     "desde": 1054,
+     "disponible_campana": true,
+     "faccion": "almoravidos",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Ibn al-Athīr, al-Kāmil fī al-Tārīkh.",
+     "habilidades": [],
+     "hasta": 1147,
+     "id": "infante_almoravida",
+     "nombre": "Infante almorávida",
+     "notas": "Infantería ligera con lanza y espada, apoyada por su caballería. El ejército almorávida combinaba infantería disciplinada y jinetes.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 2.0,
+       "cadencia": 1.2,
+       "dano": 10
+      },
+      "distancia": null,
+      "tipo": "melee"
+     }
+    },
+    {
+     "actos": [
+      2
+     ],
+     "armas": [
+      "arco"
+     ],
+     "atributos": {
+      "alcance": 24.0,
+      "armadura": 1,
+      "cadencia": 1.0,
+      "dano": 8,
+      "moral": 85,
+      "salud": 75,
+      "supresion": 1.2,
+      "velocidad": 3.2
+     },
+     "categoria": "arquero",
+     "coste": {
+      "municiones": 25,
+      "piedad": 0,
+      "reclutas": 90,
+      "suministros": 0
+     },
+     "desde": 1054,
+     "disponible_campana": true,
+     "faccion": "almoravidos",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Crónica de Alfonso X, Estoria de España.",
+     "habilidades": [],
+     "hasta": 1147,
+     "id": "arquero_almoravida",
+     "nombre": "Arquero almorávida",
+     "notas": "Arquero de arco. El arco era el arma habitual de la infantería islámica; la ballesta no aparece en la hueste almorávida de 1085.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": null,
+      "distancia": {
+       "alcance": 24.0,
+       "cadencia": 1.0,
+       "dano": 8.0
+      },
+      "tipo": "distancia"
+     }
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "armas": [
+      "lanza",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 1.6,
+      "armadura": 8,
+      "cadencia": 1.0,
+      "dano": 22,
+      "moral": 110,
+      "salud": 160,
+      "supresion": 0.9,
+      "velocidad": 6.0
+     },
+     "categoria": "caballeria_pesada",
+     "coste": {
+      "municiones": 25,
+      "piedad": 0,
+      "reclutas": 190,
+      "suministros": 25
+     },
+     "desde": 1121,
+     "disponible_campana": true,
+     "faccion": "almohades",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Ibn al-Athīr, al-Kāmil fī al-Tārīkh.",
+     "habilidades": [],
+     "hasta": 1269,
+     "id": "caballero_almohade",
+     "nombre": "Caballero almohade",
+     "notas": "Caballería pesada del califato almohade, con lanza y espada, organizada en unidades que combatían en formación y no en la melee suelta.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 2.4,
+       "cadencia": 1.0,
+       "dano": 22
+      },
+      "distancia": null,
+      "tipo": "melee"
+     }
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "armas": [
+      "javalina",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 20.0,
+      "armadura": 2,
+      "cadencia": 0.8,
+      "dano": 7,
+      "moral": 90,
+      "salud": 100,
+      "supresion": 1.0,
+      "velocidad": 6.8
+     },
+     "categoria": "caballeria_ligera",
+     "coste": {
+      "municiones": 15,
+      "piedad": 0,
+      "reclutas": 130,
+      "suministros": 15
+     },
+     "desde": 1121,
+     "disponible_campana": true,
+     "faccion": "almohades",
+     "fuente": "Ibn al-Athīr, al-Kāmil fī al-Tārīkh; Crónica de Alfonso X, Estoria de España.",
+     "habilidades": [],
+     "hasta": 1269,
+     "id": "jinete_almohade",
+     "nombre": "Jinete almohade",
+     "notas": "Jinete ligero con javalina y espada, empleado en la harassing de las columnas y en el flanqueo de las líneas cristianas.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 1.6,
+       "cadencia": 1.0,
+       "dano": 14.0
+      },
+      "distancia": {
+       "alcance": 9.0,
+       "cadencia": 0.45,
+       "dano": 12.0
+      },
+      "tipo": "mixto"
+     }
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "armas": [
+      "lanza",
+      "espada"
+     ],
+     "atributos": {
+      "alcance": 1.0,
+      "armadura": 2,
+      "cadencia": 1.2,
+      "dano": 10,
+      "moral": 90,
+      "salud": 90,
+      "supresion": 0.8,
+      "velocidad": 3.6
+     },
+     "categoria": "infanteria_ligera",
+     "coste": {
+      "municiones": 5,
+      "piedad": 0,
+      "reclutas": 80,
+      "suministros": 0
+     },
+     "desde": 1121,
+     "disponible_campana": true,
+     "faccion": "almohades",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Ibn Khaldūn, Kitāb al-ʿIbar.",
+     "habilidades": [],
+     "hasta": 1269,
+     "id": "infante_almohade",
+     "nombre": "Infante almohade",
+     "notas": "Infantería ligera con lanza y espada, capaz de recibir la carga de la caballería y de contraatacar en formación.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": {
+       "alcance": 2.0,
+       "cadencia": 1.2,
+       "dano": 10
+      },
+      "distancia": null,
+      "tipo": "melee"
+     }
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "armas": [
+      "ballesta"
+     ],
+     "atributos": {
+      "alcance": 24.0,
+      "armadura": 1,
+      "cadencia": 1.0,
+      "dano": 8,
+      "moral": 85,
+      "salud": 75,
+      "supresion": 1.2,
+      "velocidad": 3.2
+     },
+     "categoria": "arquero",
+     "coste": {
+      "municiones": 25,
+      "piedad": 0,
+      "reclutas": 90,
+      "suministros": 0
+     },
+     "desde": 1121,
+     "disponible_campana": true,
+     "faccion": "almohades",
+     "fuente": "Crónica de Alfonso X, Estoria de España; Ibn al-Athīr, al-Kāmil fī al-Tārīkh.",
+     "habilidades": [],
+     "hasta": 1269,
+     "id": "ballestero_almohade",
+     "nombre": "Ballestero almohade",
+     "notas": "Tirador de ballesta. Los almohades emplearon la ballesta de manera sistemática; su infantería de ballesteros fue la que quebró la línea cristiana en Las Navas de Tolosa (1212).",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": null,
+      "distancia": {
+       "alcance": 22.0,
+       "cadencia": 0.55,
+       "dano": 12.0
+      },
+      "tipo": "distancia"
+     }
+    },
+    {
+     "actos": [
+      3,
+      4
+     ],
+     "armas": [
+      "honda"
+     ],
+     "atributos": {
+      "alcance": 24.0,
+      "armadura": 1,
+      "cadencia": 1.0,
+      "dano": 8,
+      "moral": 85,
+      "salud": 75,
+      "supresion": 1.2,
+      "velocidad": 3.2
+     },
+     "categoria": "arquero",
+     "coste": {
+      "municiones": 25,
+      "piedad": 0,
+      "reclutas": 90,
+      "suministros": 0
+     },
+     "desde": 1121,
+     "disponible_campana": true,
+     "faccion": "almohades",
+     "fuente": "Ibn ʿIdrīs, Ḥazawt al-Andalus; Ibn Khaldūn, Kitāb al-ʿIbar.",
+     "habilidades": [],
+     "hasta": 1269,
+     "id": "hondero_almohade",
+     "nombre": "Hondero almohade",
+     "notas": "Tirador de honda, el arma de la infantería ligera andalusí para hostigar sin exponerse.",
+     "orden_militar": false,
+     "perfil": {
+      "cuerpo": null,
+      "distancia": {
+       "alcance": 16.0,
+       "cadencia": 1.1,
+       "dano": 7.0
+      },
+      "tipo": "distancia"
+     }
+    },
+    {
+     "actos": [
+      4,
       5
      ],
      "armas": [
@@ -16133,6 +17700,6 @@
   }
  },
  "descripcion": "Catalogo historico de EL ULTIMO IMPERIO: unidades, habilidades, escenarios, campanas, mapas, cronologia y glosario, con sus fuentes.",
- "generado": "2026-12-22T17:11:30Z",
+ "generado": "2026-12-23T07:36:58Z",
  "version": 1
 }
